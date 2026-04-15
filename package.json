@@ -1,0 +1,1 @@
+{"homepage":"https://uwesieeger-cell.github.io/MedFlow-","scripts":{"deploy":"npm run build && gh-pages -d dist"}}
